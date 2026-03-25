@@ -1,1 +1,1 @@
-he creado el archivo2
+Hola soy archivo2.txt
